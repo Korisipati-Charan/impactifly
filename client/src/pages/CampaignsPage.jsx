@@ -91,7 +91,7 @@ export default function CampaignsPage() {
               )}
             </div>
             <div className="field">
-              <label htmlFor="impactLabel">Impact label</label>
+              <label htmlFor="impactLabel">Impact label marks please</label>
               <input className="input" id="impactLabel" {...campaignForm.register("impactLabel")} />
               {campaignForm.formState.errors.impactLabel && (
                 <p className="text-xs text-red-600 mt-1">{campaignForm.formState.errors.impactLabel.message}</p>
