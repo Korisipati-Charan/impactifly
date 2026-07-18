@@ -1,5 +1,5 @@
 server:
-  port: ${IMPACTIFLY_SERVER_PORT:18080}
+  port: ${PORT:${IMPACTIFLY_SERVER_PORT:18080}}
 
 spring:
   application:
@@ -28,7 +28,7 @@ app:
     secret: ${IMPACTIFLY_JWT_SECRET:dev-only-impactifly-signing-key-change-before-production}
     expires-in-minutes: ${IMPACTIFLY_JWT_EXPIRES_MINUTES:240}
   cors:
-    allowed-origins: ${IMPACTIFLY_ALLOWED_ORIGINS:http://localhost:5173,http://127.0.0.1:5173}
+    allowed-origins: ${IMPACTIFLY_ALLOWED_ORIGINS:http://localhost:5173,http://127.0.0.1:5173,https://*.vercel.app}
 
 springdoc:
   swagger-ui:

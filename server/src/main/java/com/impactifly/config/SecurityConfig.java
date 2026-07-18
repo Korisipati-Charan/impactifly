@@ -56,8 +56,9 @@ public class SecurityConfig {
   CorsConfigurationSource corsConfigurationSource(@Value("${app.cors.allowed-origins:*}") String allowedOrigins) {
     var configuration = new CorsConfiguration();
     var origins = Arrays.stream(allowedOrigins.split(",")).map(String::trim).filter(origin -> !origin.isBlank()).toList();
-    if (origins.contains("*")) {
-      configuration.setAllowedOriginPatterns(List.of("*"));
+    var hasPattern = origins.stream().anyMatch(origin -> origin.contains("*"));
+    if (hasPattern) {
+      configuration.setAllowedOriginPatterns(origins);
     } else {
       configuration.setAllowedOrigins(origins);
     }
