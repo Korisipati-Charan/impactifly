@@ -1,0 +1,15 @@
+.git
+.gitignore
+.vscode
+.agents
+node_modules
+target
+tmp
+maven
+maven.zip
+*.log
+.DS_Store
+README.md
+Rules.MD
+BestPractices.MD
+logs.md

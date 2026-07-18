@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Impactifly Donation Management</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Primary">
+        <a class="brand" href="#dashboard" data-view-link="dashboard" aria-label="Impactifly dashboard">
+          <span class="brand-mark">I</span>
+          <span>
+            <strong>Impactifly</strong>
+            <small>Giving Ops</small>
+          </span>
+        </a>
+
+        <nav class="nav-stack" aria-label="Main navigation">
+          <button class="nav-item is-active" type="button" data-view-link="dashboard">
+            <span class="nav-icon">#</span>
+            Dashboard
+          </button>
+          <button class="nav-item" type="button" data-view-link="donate">
+            <span class="nav-icon">$</span>
+            Donate
+          </button>
+          <button class="nav-item" type="button" data-view-link="campaigns">
+            <span class="nav-icon">+</span>
+            Campaigns
+          </button>
+          <button class="nav-item" type="button" data-view-link="donors">
+            <span class="nav-icon">@</span>
+            Donors
+          </button>
+          <button class="nav-item" type="button" data-view-link="reports">
+            <span class="nav-icon">%</span>
+            Reports
+          </button>
+          <button class="nav-item" type="button" data-view-link="admin">
+            <span class="nav-icon">!</span>
+            Admin
+          </button>
+        </nav>
+
+        <section class="sidebar-panel" aria-label="Monthly target">
+          <p class="label">July target</p>
+          <strong id="sidebar-target">$0</strong>
+          <div class="mini-progress" aria-hidden="true"><span id="sidebar-progress"></span></div>
+          <small id="sidebar-progress-label">0% funded</small>
+        </section>
+      </aside>
+
+      <div class="workspace">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Donation operations</p>
+            <h1 id="page-title">Dashboard</h1>
+          </div>
+          <div class="topbar-actions">
+            <button class="ghost-button" type="button" id="seed-reset">Reset demo</button>
+            <button class="primary-button" type="button" data-view-link="donate">New donation</button>
+          </div>
+        </header>
+
+        <main class="view-root" id="view-root" tabindex="-1"></main>
+      </div>
+    </div>
+
+    <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
